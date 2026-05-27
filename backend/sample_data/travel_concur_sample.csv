@@ -1,0 +1,24 @@
+Report Name,Employee ID,Employee Name,Expense Type,Transaction Date,Amount,Currency,Vendor,Origin,Destination,Distance,Distance Unit,Nights,Trip Purpose,Cost Center
+Q1-2024-BD-001,EMP-0234,Priya Sharma,Airfare,2024-01-08,12500,INR,IndiGo,BOM,DEL,,,Client Meeting,BD-NORTH
+Q1-2024-BD-001,EMP-0234,Priya Sharma,Hotel,2024-01-08,8500,INR,Marriott New Delhi,,,,,2,Client Meeting,BD-NORTH
+Q1-2024-BD-001,EMP-0234,Priya Sharma,Taxi,2024-01-08,450,INR,Ola Cabs,,,22,km,,Client Meeting,BD-NORTH
+Q1-2024-BD-001,EMP-0234,Priya Sharma,Airfare,2024-01-10,11800,INR,IndiGo,DEL,BOM,,,Client Meeting,BD-NORTH
+Q1-2024-BD-002,EMP-0089,Rahul Verma,Airfare,2024-01-15,85000,INR,Air India,BOM,LHR,,,Board Meeting,EXEC
+Q1-2024-BD-002,EMP-0089,Rahul Verma,Hotel,2024-01-15,25000,INR,Hilton London,,,,,3,Board Meeting,EXEC
+Q1-2024-BD-002,EMP-0089,Rahul Verma,Taxi,2024-01-15,3200,INR,Black Cab London,,,,,,Board Meeting,EXEC
+Q1-2024-BD-002,EMP-0089,Rahul Verma,Airfare,2024-01-18,82000,INR,Air India,LHR,BOM,,,Board Meeting,EXEC
+Q1-2024-TECH-003,EMP-0456,Ananya Krishnan,Airfare,2024-02-05,9800,INR,SpiceJet,BLR,HYD,,,Tech Conference,ENGG
+Q1-2024-TECH-003,EMP-0456,Ananya Krishnan,Hotel,2024-02-05,6200,INR,Novotel Hyderabad,,,,,2,Tech Conference,ENGG
+Q1-2024-TECH-003,EMP-0456,Ananya Krishnan,Cab,2024-02-05,280,INR,Rapido,,,15,km,,Tech Conference,ENGG
+Q1-2024-TECH-003,EMP-0456,Ananya Krishnan,Airfare,2024-02-07,10200,INR,SpiceJet,HYD,BLR,,,Tech Conference,ENGG
+Q1-2024-OPS-004,EMP-0678,Sanjay Mehta,Train,2024-02-12,1800,INR,Indian Railways,Mumbai Central,Pune,148,km,,Vendor Visit,OPS
+Q1-2024-OPS-004,EMP-0678,Sanjay Mehta,Cab,2024-02-12,350,INR,Ola Cabs,,,18,km,,Vendor Visit,OPS
+Q1-2024-INT-005,EMP-0123,Deepika Nair,Airfare,2024-03-01,145000,INR,Emirates,BOM,DXB,,,Singapore Summit,BD-INTL
+Q1-2024-INT-005,EMP-0123,Deepika Nair,Airfare,2024-03-01,165000,INR,Singapore Airlines,DXB,SIN,,,Singapore Summit,BD-INTL
+Q1-2024-INT-005,EMP-0123,Deepika Nair,Hotel,2024-03-02,18500,SGD,Marina Bay Sands,,,,,4,Singapore Summit,BD-INTL
+Q1-2024-INT-005,EMP-0123,Deepika Nair,Airfare,2024-03-06,155000,INR,Singapore Airlines,SIN,BOM,,,Singapore Summit,BD-INTL
+Q1-2024-LOCAL-006,EMP-0901,Kiran Rao,Meals,2024-03-10,1200,INR,Theobroma,,,,,,,ADMIN
+Q1-2024-LOCAL-006,EMP-0901,Kiran Rao,Airfare,2024-03-15,8900,INR,IndiGo,MAA,CCU,,,Audit Visit,FINANCE
+Q1-2024-LOCAL-006,EMP-0901,Kiran Rao,Hotel,2024-03-15,5500,INR,Taj Bengal Kolkata,,,,,1,Audit Visit,FINANCE
+Q1-2024-LOCAL-006,EMP-0901,Kiran Rao,Airfare,2024-03-16,9200,INR,IndiGo,CCU,MAA,,,Audit Visit,FINANCE
+Q1-2024-NODATA-007,EMP-0777,Test User,Airfare,2024-03-20,25000,INR,Unknown Airline,Unknown City,Unknown Dest,,,Project Visit,TEST

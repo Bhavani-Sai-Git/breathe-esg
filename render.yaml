@@ -1,0 +1,80 @@
+# render.yaml — Render.com deployment configuration
+#
+# Deploys two services:
+# 1. breathe-esg-api  — Django backend (web service)
+# 2. breathe-esg-web  — React frontend (static site)
+# Plus one managed PostgreSQL database.
+#
+# Deploy steps:
+# 1. Push this repo to GitHub
+# 2. Go to render.com → New → Blueprint → connect your repo
+# 3. Render will detect this file and create all services
+# 4. After deploy, open the API service shell and run:
+#    python manage.py migrate
+#    python manage.py setup_demo --with-data
+
+services:
+  # ── Django API ─────────────────────────────────────────────────
+  - type: web
+    name: breathe-esg-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt && python manage.py collectstatic --noinput
+    startCommand: gunicorn breathe.wsgi:application --bind 0.0.0.0:$PORT --workers 2 --timeout 120
+    envVars:
+      - key: DJANGO_SETTINGS_MODULE
+        value: breathe.settings
+      - key: DEBUG
+        value: "False"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ALLOWED_HOSTS
+        value: ".onrender.com"
+      - key: CORS_ALLOW_ALL_ORIGINS
+        value: "True"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: breathe-esg-db
+          property: connectionString
+      - key: DB_NAME
+        fromDatabase:
+          name: breathe-esg-db
+          property: database
+      - key: DB_USER
+        fromDatabase:
+          name: breathe-esg-db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: breathe-esg-db
+          property: password
+      - key: DB_HOST
+        fromDatabase:
+          name: breathe-esg-db
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: breathe-esg-db
+          property: port
+    healthCheckPath: /api/dashboard/
+
+  # ── React frontend ─────────────────────────────────────────────
+  - type: web
+    name: breathe-esg-web
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: build
+    envVars:
+      - key: REACT_APP_API_URL
+        # Set this to your breathe-esg-api URL after first deploy
+        value: ""
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+
+databases:
+  - name: breathe-esg-db
+    databaseName: breathe_esg
+    plan: free

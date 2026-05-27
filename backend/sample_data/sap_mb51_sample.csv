@@ -1,0 +1,16 @@
+Posting Date,Material Doc.,Material,Material Description,Plant,Movement Type,Quantity,Unit of Entry,Amount in LC,Currency,Vendor,Text
+15.01.2024,5000012301,DIESEL-01,High Speed Diesel,1000,201,2500,L,212500,INR,V-BPCL-001,Fuel for DG sets - Plant 1000
+22.01.2024,5000012302,DIESEL-01,High Speed Diesel,1000,201,1800,L,153000,INR,V-BPCL-001,Fuel for DG sets - Plant 1000
+05.02.2024,5000012303,LPG-02,Liquefied Petroleum Gas,2000,261,450,KG,38250,INR,V-HPCL-002,LPG for cafeteria boiler
+12.02.2024,5000012304,DIESEL-01,High Speed Diesel,1000,101,10000,L,850000,INR,V-BPCL-001,Goods receipt - monthly diesel delivery
+14.02.2024,5000012305,DIESEL-01,High Speed Diesel,1000,201,3200,L,272000,INR,V-BPCL-001,Feb diesel consumption DG Plant 1000
+18.02.2024,5000012306,CNG-03,Compressed Natural Gas,3000,201,800,KG,72000,INR,V-GAIL-003,CNG fleet vehicles Plant 3000
+25.02.2024,5000012307,RAW-MAT-A1,Steel Rods Grade A,1000,101,5000,KG,425000,INR,V-TATA-STEEL,Raw material procurement
+28.02.2024,5000012308,FURNACE-OIL,Furnace Oil 180 CST,2000,261,1200,L,108000,INR,V-IOCL-004,Furnace oil for heat treatment
+01.03.2024,5000012309,DIESEL-01,High Speed Diesel,2000,201,900,L,76500,INR,V-BPCL-001,Diesel Plant 2000 DG
+10.03.2024,5000012310,LPG-02,Liquefied Petroleum Gas,1000,201,0,KG,0,INR,V-HPCL-002,Test entry - should be flagged
+15.03.2024,5000012311,DIESEL-01,High Speed Diesel,1000,201,85000,L,7225000,INR,V-BPCL-001,Quarterly bulk diesel - verify quantity
+20.03.2024,5000012312,DIESEL-01,High Speed Diesel,4000,201,1100,L,93500,INR,V-BPCL-001,Plant 4000 emergency gen
+25.03.2024,5000012313,COAL-THERMAL,Thermal Coal Grade C,2000,261,25,TO,87500,INR,V-COAL-IND,Coal for thermal process
+28.03.2024,5000012314,PACKING-MAT,Corrugated Packaging,1000,261,2000,KG,18000,INR,V-PKG-LOCAL,Packaging material consumption
+31.03.2024,5000012315,DIESEL-01,High Speed Diesel,1000,301,500,L,42500,INR,,Transfer to Plant 2000 warehouse
